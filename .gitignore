@@ -1,0 +1,34 @@
+# Xcode
+#
+# gitignore contributors: scrollz, amoblin
+
+## Build results
+build/
+DerivedData/
+
+## Skeleton project files
+*.moved-aside
+*.xcuserstate
+
+## User-specific files
+xcuserdata/
+
+## Scripts
+*.sh
+
+## Error logs
+*.log
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+## Swift Package Manager
+.build/
+.swiftpm/
+
+## Mac OS stuff
+.DS_Store
+
+## Other
+*.nosync
